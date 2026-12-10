@@ -13,12 +13,14 @@ jobs:
 
       - name: Extrair projeto do zip
         run: |
-          if [ -f PRINT-VIP1.zip ]; then
-            unzip -q -o PRINT-VIP1.zip -x '.github/*'
-            rm PRINT-VIP1.zip
-          fi
+          for z in *.zip; do
+            if [ -f "$z" ]; then
+              unzip -q -o "$z" -x '.github/*'
+              rm "$z"
+            fi
+          done
           if [ ! -d app/src ]; then
-            echo "::error::Pasta app/src nao encontrada. Envie o PRINT-VIP1.zip para a raiz do repositorio."
+            echo "::error::Pasta app/src nao encontrada. Envie o zip do projeto para a raiz do repositorio."
             exit 1
           fi
 
