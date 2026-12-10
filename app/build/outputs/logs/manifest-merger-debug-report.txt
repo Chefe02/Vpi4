@@ -1,0 +1,79 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:2:1-24:12
+	package
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:3:22-64
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:4:5-78
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:4:22-75
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:5:5-77
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:5:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:6:5-94
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:6:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:7:22-74
+application
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:8:5-23:19
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:8:5-23:19
+	android:extractNativeLibs
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:11:9-37
+	android:icon
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:10:9-56
+	android:allowBackup
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:9:9-36
+	android:theme
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:12:9-72
+activity#com.printvip.telegramshot.MainActivity
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:9-18:20
+	android:exported
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:48-71
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:15:17-69
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:16:27-74
+service#com.printvip.telegramshot.FloatingCaptureService
+ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:19:9-22:63
+	android:exported
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:21:13-37
+	android:foregroundServiceType
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:22:13-60
+	android:name
+		ADDED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:20:13-51
+uses-sdk
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml

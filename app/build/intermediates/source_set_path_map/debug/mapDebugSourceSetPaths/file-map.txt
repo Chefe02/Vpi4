@@ -1,0 +1,7 @@
+com.printvip.telegramshot.app-pngs-0 /home/runner/work/Vpi4/Vpi4/app/build/generated/res/pngs/debug
+com.printvip.telegramshot.app-resValues-1 /home/runner/work/Vpi4/Vpi4/app/build/generated/res/resValues/debug
+com.printvip.telegramshot.app-packageDebugResources-2 /home/runner/work/Vpi4/Vpi4/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.printvip.telegramshot.app-packageDebugResources-3 /home/runner/work/Vpi4/Vpi4/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.printvip.telegramshot.app-debug-4 /home/runner/work/Vpi4/Vpi4/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.printvip.telegramshot.app-debug-5 /home/runner/work/Vpi4/Vpi4/app/src/debug/res
+com.printvip.telegramshot.app-main-6 /home/runner/work/Vpi4/Vpi4/app/src/main/res

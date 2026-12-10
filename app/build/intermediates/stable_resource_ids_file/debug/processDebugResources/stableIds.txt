@@ -1,0 +1,12 @@
+com.printvip.telegramshot:layout/floating_button = 0x7f030001
+com.printvip.telegramshot:layout/activity_main = 0x7f030000
+com.printvip.telegramshot:id/cancel = 0x7f020002
+com.printvip.telegramshot:id/token = 0x7f020007
+com.printvip.telegramshot:id/chat = 0x7f020003
+com.printvip.telegramshot:id/savePos = 0x7f020005
+com.printvip.telegramshot:id/save = 0x7f020004
+com.printvip.telegramshot:id/toggle = 0x7f020006
+com.printvip.telegramshot:layout/overlay_calibration = 0x7f030002
+com.printvip.telegramshot:id/calibrate = 0x7f020001
+com.printvip.telegramshot:id/area = 0x7f020000
+com.printvip.telegramshot:drawable/bubble = 0x7f010000

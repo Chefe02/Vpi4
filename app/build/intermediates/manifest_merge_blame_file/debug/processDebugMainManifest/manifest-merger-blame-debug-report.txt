@@ -1,0 +1,67 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.printvip.telegramshot"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:3:5-67
+11-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+12-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:4:5-78
+12-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:4:22-75
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:5:5-77
+13-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:5:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+14-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:6:5-94
+14-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:6:22-91
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:7:5-77
+15-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:7:22-74
+16
+17    <application
+17-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:8:5-23:19
+18        android:allowBackup="false"
+18-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:9:9-36
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:icon="@android:drawable/ic_menu_camera"
+21-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:10:9-56
+22        android:label="TelegramShot"
+22-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:11:9-37
+23        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+23-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:12:9-72
+24        <activity
+24-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:9-18:20
+25            android:name="com.printvip.telegramshot.MainActivity"
+25-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:19-47
+26            android:exported="true" >
+26-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:13:48-71
+27            <intent-filter>
+27-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:14:13-17:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:15:17-69
+28-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:15:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:16:17-77
+30-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:16:27-74
+31            </intent-filter>
+32        </activity>
+33
+34        <service
+34-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:19:9-22:63
+35            android:name="com.printvip.telegramshot.FloatingCaptureService"
+35-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:20:13-51
+36            android:exported="false"
+36-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:21:13-37
+37            android:foregroundServiceType="mediaProjection" />
+37-->/home/runner/work/Vpi4/Vpi4/app/src/main/AndroidManifest.xml:22:13-60
+38    </application>
+39
+40</manifest>

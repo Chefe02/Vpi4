@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+drawable bubble
+id area
+id calibrate
+id cancel
+id chat
+id save
+id savePos
+id toggle
+id token
+layout activity_main
+layout floating_button
+layout overlay_calibration
