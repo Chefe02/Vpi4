@@ -11,95 +11,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Extrair projeto do zip
+      - name: Criar projeto
         run: |
-          for z in *.zip; do
-            if [ -f "$z" ]; then
-              unzip -q -o "$z" -x '.github/*' '*/.github/*' '__MACOSX/*' || true
-              rm "$z"
-            fi
-          done
-          if [ ! -f settings.gradle ] && [ ! -f settings.gradle.kts ]; then
-            FILE=$(find . -name 'settings.gradle*' -not -path './.git/*' | head -n 1)
-            if [ -z "$FILE" ]; then
-              echo "::error::settings.gradle nao encontrado dentro do zip. Lista de ficheiros abaixo."
-              find . -not -path './.git/*' | head -60
-              exit 1
-            fi
-            SRC=$(dirname "$FILE")
-            cp -a "$SRC"/. .
-            rm -rf "$SRC"
-          fi
-          if [ ! -d app/src ]; then
-            echo "::error::Pasta app/src nao encontrada. Lista de ficheiros abaixo."
-            find . -not -path './.git/*' | head -60
-            exit 1
-          fi
-
-      - name: Corrigir ficheiros Gradle
-        run: |
-          rm -f build.gradle.kts settings.gradle.kts app/build.gradle.kts
-          cat > build.gradle <<'EOF'
-          plugins {
-              id 'com.android.application' version '8.5.2' apply false
-              id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
-          }
-          EOF
-          cat > settings.gradle <<'EOF'
-          pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
-          dependencyResolutionManagement { repositories { google(); mavenCentral() } }
-          rootProject.name = "TelegramShot"
-          include ':app'
-          EOF
-          cat > gradle.properties <<'EOF'
-          org.gradle.jvmargs=-Xmx2048m
-          EOF
-          cat > app/build.gradle <<'EOF'
-          plugins {
-              id 'com.android.application'
-              id 'org.jetbrains.kotlin.android'
-          }
-          android {
-              namespace 'com.printvip.telegramshot'
-              compileSdk 34
-              defaultConfig {
-                  applicationId 'com.printvip.telegramshot'
-                  minSdk 29
-                  targetSdk 34
-                  versionCode 1
-                  versionName '1.0'
-              }
-              compileOptions {
-                  sourceCompatibility JavaVersion.VERSION_17
-                  targetCompatibility JavaVersion.VERSION_17
-              }
-              kotlinOptions { jvmTarget = '17' }
-          }
-          EOF
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.7'
-
-      - name: Compilar APK
-        run: gradle assembleDebug --no-daemon
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
-
-      - name: Salvar projeto organizado no repositorio
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet && exit 0
-          git commit -m "Organiza projeto na raiz"
-          git push
+          rm -f *.zip build.yml
+          base64 -d > src.tgz <<'EOF_B64'
+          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
+          W xUXAAAA
+          EOF_B64
