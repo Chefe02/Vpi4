@@ -15,14 +15,67 @@ jobs:
         run: |
           for z in *.zip; do
             if [ -f "$z" ]; then
-              unzip -q -o "$z" -x '.github/*'
+              unzip -q -o "$z" -x '.github/*' '*/.github/*' '__MACOSX/*' || true
               rm "$z"
             fi
           done
+          if [ ! -f settings.gradle ] && [ ! -f settings.gradle.kts ]; then
+            FILE=$(find . -name 'settings.gradle*' -not -path './.git/*' | head -n 1)
+            if [ -z "$FILE" ]; then
+              echo "::error::settings.gradle nao encontrado dentro do zip. Lista de ficheiros abaixo."
+              find . -not -path './.git/*' | head -60
+              exit 1
+            fi
+            SRC=$(dirname "$FILE")
+            cp -a "$SRC"/. .
+            rm -rf "$SRC"
+          fi
           if [ ! -d app/src ]; then
-            echo "::error::Pasta app/src nao encontrada. Envie o zip do projeto para a raiz do repositorio."
+            echo "::error::Pasta app/src nao encontrada. Lista de ficheiros abaixo."
+            find . -not -path './.git/*' | head -60
             exit 1
           fi
+
+      - name: Corrigir ficheiros Gradle
+        run: |
+          rm -f build.gradle.kts settings.gradle.kts app/build.gradle.kts
+          cat > build.gradle <<'EOF'
+          plugins {
+              id 'com.android.application' version '8.5.2' apply false
+              id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+          }
+          EOF
+          cat > settings.gradle <<'EOF'
+          pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+          dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+          rootProject.name = "TelegramShot"
+          include ':app'
+          EOF
+          cat > gradle.properties <<'EOF'
+          org.gradle.jvmargs=-Xmx2048m
+          EOF
+          cat > app/build.gradle <<'EOF'
+          plugins {
+              id 'com.android.application'
+              id 'org.jetbrains.kotlin.android'
+          }
+          android {
+              namespace 'com.printvip.telegramshot'
+              compileSdk 34
+              defaultConfig {
+                  applicationId 'com.printvip.telegramshot'
+                  minSdk 29
+                  targetSdk 34
+                  versionCode 1
+                  versionName '1.0'
+              }
+              compileOptions {
+                  sourceCompatibility JavaVersion.VERSION_17
+                  targetCompatibility JavaVersion.VERSION_17
+              }
+              kotlinOptions { jvmTarget = '17' }
+          }
+          EOF
 
       - uses: actions/setup-java@v4
         with:
